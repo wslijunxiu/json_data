@@ -1,0 +1,613 @@
+{
+    "dict_sqdata":
+    {
+        "李均秀1": "F8-E4-3B-5A-B9-55",
+        "李均秀": "F8:E4:3B:5A:B9:55",
+        "林于斯": "00-68-EB-BF-AC-1B",
+        "吴淑祯": "6C-1F-F7-07-69-5B",
+        "郑雨": "F3-D3-11-EE-67-B8",
+        "潘嘉燕": "00-15-5D-F7-2F-57",
+        "谢轼昕": "70-70-FC-07-AB-2A",
+        "孔少立": "BC-EC-A0-48-F5-6D",
+        "许杰坤": "20-7B-D5-1A-23-41",
+        "叶杏姿": "64-6C-80-DA-18-AB",
+        "吴波峰": "96:5F:54:F2:4C:CC",
+        "赖春玲": "00:0E:C6:77:DC:B2",
+        "吴碗仪": "FA:DA:C5:6A:94:62",
+        "张美欢": "F8-E4:3B:A0:37:28",
+        "朱慧": "2C-56-DC-74-3C-93",
+        "林考闻": "6C-1F-F7-09-3E-DE",
+        "梁允静": "DC:97:BA:F5:F6:FD",
+        "蔡小聪": "7C-8A-E1-6A-32-A3",
+        "王富平": "10:7C:61:23:22:E1",
+        "朱安琪": "6C-1F-F7-09-3D-B4",
+        "罗梦娜": "00-E0-4C-68-01-A4",
+        "刘玉萍": "6C-1F-F7-04-83-1E",
+        "劳艳玲": "08-8F-C3-5E-7B-25",
+        "何梅花": "6C-2F-80-5D-32-CO",
+        "江健茹": "60-E9-AA-D3-5F-BD",
+        "杨阳": "38-F3-AB-D8-FF-36",
+        "熊小坤": "28-D2-44-88-27-B7",
+        "李锦明": "6C-1F-F7-5F-F1-95",
+        "谭海梅": "00-E0-4C-36-12-E3",
+        "范剑锋": "8C-16-45-60-A9-5E",
+        "彭妙英": "00-15-5D-37-53-02"
+    },
+    "dict_sqTime":
+    {
+        "李均秀": "2027-12-01 00:00",
+        "李均秀1": "2027-12-01 00:00",
+        "林于斯": "2026-12-17 17:00",
+        "吴淑祯": "2026-12-01 00:00",
+        "郑雨": "2026-12-01 00:00",
+        "潘嘉燕": "2026-12-01 00:00",
+        "谢轼昕": "2026-12-01 00:00",
+        "孔少立": "2026-12-01 00:00",
+        "许杰坤": "2026-12-01 00:00",
+        "叶杏姿": "2026-12-01 00:00",
+        "吴波峰": "2026-03-01 00:00",
+        "赖春玲": "2026-03-01 00:00",
+        "张美欢": "2026-12-01 00:00",
+        "吴碗仪": "2026-12-01 00:00",
+        "朱慧": "2026-12-01 00:00",
+        "林考闻": "2026-12-01 00:00",
+        "梁允静": "2026-12-01 00:00",
+        "蔡小聪": "2026-12-01 00:00",
+        "王富平": "2026-12-01 00:01",
+        "朱安琪": "2026-12-01 00:00",
+        "罗梦娜": "2026-12-01 00:00",
+        "刘玉萍": "202612-01 00:00",
+        "劳艳玲": "2026-12-02 00:00",
+        "何梅花": "2026-12-02 00:00",
+        "江健茹": "2026-12-02 00:00",
+        "杨阳": "2026-12-02 00:00",
+        "熊小坤": "2026-12-02 00:00",
+        "李锦明": "2026-12-02 00:00",
+        "谭海梅": "2026-12-02 00:00",
+        "范剑锋": "2026-12-02 00:00",
+        "彭妙英": "2026-12-02 00:00"
+    },
+    "AI_dict_sqTime":
+    {
+        "李均秀": "2026-12-21 23:59",
+        "李均秀1": "2026-12-21 23:59",
+        "林于斯": "2026-03-16 23:00",
+        "吴淑祯": "2025-7-01 00:00",
+        "郑雨": "2025-7-01 00:00",
+        "潘嘉燕": "2026-04-03 22:00",
+        "谢轼昕": "2025-7-01 00:00",
+        "孔少立": "2025-7-01 00:00",
+        "许杰坤": "2025-7-01 00:00",
+        "叶杏姿": "2025-12-17 16:00",
+        "吴波峰": "2025-7-01 00:00",
+        "赖春玲": "2025-7-01 00:00",
+        "张美欢": "2025-7-01 00:00",
+        "吴碗仪": "2025-7-01 00:00",
+        "朱慧": "2025-12-6 23:59",
+        "林考闻": "2025-9-03 20:00",
+        "梁允静": "2025-7-01 00:00",
+        "蔡小聪": "2025-9-11 22:00",
+        "王富平": "2025-7-01 00:01",
+        "朱安琪": "2025-7-1 23:00",
+        "罗梦娜": "2025-6-01 00:00",
+        "刘玉萍": "2025-6-01 00:00",
+        "劳艳玲": "2025-6-01 00:00",
+        "何梅花": "2025-6-02 00:00",
+        "江健茹": "2025-7-28 15:30",
+        "杨阳": "2025-7-28 15:30",
+        "熊小坤": "2025-7-28 15:30",
+        "李锦明": "2025-7-28 15:30",
+        "谭海梅": "2026-04-02 23:59",
+        "范剑锋": "2026-03-05 00:00",
+        "彭妙英": "2026-01-23 00:00"
+    },
+    "top_title":"你好2026!",
+    "QUOTES1": ["测试用例精心设计，确保软件功能无遗漏。", "模拟多种场景，挖掘潜在漏洞与问题。", "严谨测试流程，保障软件稳定与可靠。", "对比预期结果，精准定位功能偏差。", "持续回归测试，应对代码变更与修复。", "性能测试优化，提升软件运行效率。", "自动化测试助力，提高测试效率与质量", "分析测试报告，为开发提供改进建议。", "与开发团队协作，推动产品快速迭代。", "严格把控质量关，交付优质软件产品。"],
+    "sqtime": "2025-01-22 11:46",
+    "QUOTES": ["祝测试小伙伴们，新的一年，新的开始！"],
+    "feature_auth": {
+    "ai_case_writing": {
+      "name": "AI用例辅写",
+      "description": "使用AI辅助编写测试用例的功能",
+      "enabled": true,
+      "user_auth_compact": {
+        "李均秀": ["2026-12-31 23:59", -1, 20]
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "xmind_converter": {
+      "name": "Xmind转换器",
+      "description": "将XMind文件转换为其他格式",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-12-15 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "test_case_formatter": {
+      "name": "智策用例格式化",
+      "description": "格式化测试用例",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "xmind_reverser": {
+      "name": "Xmind反向转换",
+      "description": "将其他格式转换为XMind文件",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-12-15 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "bug_association": {
+      "name": "Bug关联",
+      "description": "关联和管理Bug信息",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "bug_daily_statistics": {
+      "name": "Bug日统计",
+      "description": "统计每日Bug数据",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "ms_scenario_statistics": {
+      "name": "MS自动化场景统计",
+      "description": "统计MS自动化场景",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+         "used_today": 0
+      }
+    },
+    "performance_statistics": {
+      "name": "月度绩效统计",
+      "description": "统计月度绩效数据",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "batch_generate_files": {
+      "name": "批量生成文件",
+      "description": "批量生成指定大小或类型的文件",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-12-15 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "create_specific_size_file": {
+      "name": "创建指定大小文件",
+      "description": "创建指定大小的文件",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-12-15 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "xlsx_to_csv": {
+      "name": "XLSX转CSV",
+      "description": "将XLSX文件转换为CSV格式",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-12-15 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "csv_encoding_conversion": {
+      "name": "CSV编码转换",
+      "description": "转换CSV文件的编码格式",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-12-15 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "excel_json_formatter": {
+      "name": "Excel转JSON格式化",
+      "description": "将Excel文件转换为JSON格式并进行格式化",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-12-15 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "api_automation": {
+      "name": "接口自动化",
+      "description": "接口自动化测试工具",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "privilege_automation": {
+      "name": "权限自动化",
+      "description": "权限自动化测试工具",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "operations_assistance": {
+      "name": "运维辅助",
+      "description": "运维辅助功能工具",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "web_automation": {
+      "name": "Web自动化",
+      "description": "Web自动化测试工具",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "app_automation": {
+      "name": "App自动化",
+      "description": "App自动化测试工具",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "performance_assistance": {
+      "name": "性能辅助",
+      "description": "性能测试辅助工具",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "mock_testing": {
+      "name": "Mock测试",
+      "description": "Mock测试工具",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "swagger_documentation": {
+      "name": "Swagger接口文档生成",
+      "description": "生成Swagger接口文档",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "api_case_generation": {
+      "name": "接口用例生成",
+      "description": "生成API接口测试用例",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "functional_case_generation": {
+      "name": "功能用例生成",
+      "description": "生成功能测试用例",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "text_generation": {
+      "name": "文本生成",
+      "description": "生成测试文本数据",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "image_generation": {
+      "name": "图片生成",
+      "description": "生成测试图片数据",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "iteration_directory_generation": {
+      "name": "迭代目录生成",
+      "description": "生成迭代目录结构",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "daily_report": {
+      "name": "日报",
+      "description": "生成日常报告",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "test_memo": {
+      "name": "测试备忘录",
+      "description": "记录测试备忘信息",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "download_center": {
+      "name": "下载中心",
+      "description": "管理文件下载",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "question_bank": {
+      "name": "题库",
+      "description": "管理测试题目",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "performance_monitoring": {
+      "name": "性能监控",
+      "description": "监控系统性能",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "load_testing": {
+      "name": "负载测试",
+      "description": "执行负载测试",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "stress_testing": {
+      "name": "压力测试",
+      "description": "执行压力测试",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "vulnerability_scanning": {
+      "name": "漏洞扫描",
+      "description": "扫描系统漏洞",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "penetration_testing": {
+      "name": "渗透测试",
+      "description": "执行渗透测试",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    },
+    "security_audit": {
+      "name": "安全审计",
+      "description": "执行安全审计",
+      "enabled": true,
+      "user_auth_compact": {
+
+      },
+      "user_auth_list": [],
+      "default_auth": {
+        "expire": "2026-11-30 23:59",
+        "daily_limit": -1,
+        "used_today": 0
+      }
+    }
+  }}
